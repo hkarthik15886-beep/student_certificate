@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Certificate Form</title>
+</head>
+
+<body>
+
+<h2>Certificate Generator</h2>
+
+<form method="post">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        Generate Certificate
+    </button>
+
+</form>
+
+</body>
+</html>
